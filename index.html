@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ანი ნოზაძე - სტატია</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(120deg, #f8cdda, #1d2671);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            padding: 50px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            background: #fff;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            padding: 50px 40px;
+            position: relative;
+        }
+
+        /* Header */
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8em;
+            text-align: center;
+            margin-bottom: 40px;
+            color: #d64161;
+            opacity: 0;
+            transform: translateY(-30px);
+            transition: all 0.8s ease;
+        }
+
+        /* Paragraphs */
+        .paragraph {
+            background: #fff0f6;
+            padding: 25px 30px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            position: relative;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+
+        /* Paragraph hover effects */
+        .paragraph:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+            background: #ffe6f0;
+        }
+
+        /* Accent shapes for decoration */
+        .paragraph::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 4px;
+            background: #d64161;
+            bottom: 10px;
+            right: 20px;
+            border-radius: 2px;
+            transition: width 0.5s ease;
+        }
+
+        .paragraph:hover::after {
+            width: 60px;
+        }
+
+        /* Lists inside paragraphs */
+        .paragraph ul {
+            margin-left: 20px;
+            list-style-type: disc;
+        }
+
+        /* Other articles section */
+        .other-articles {
+            margin-top: 60px;
+            border-top: 2px solid #eee;
+            padding-top: 30px;
+        }
+
+        .other-articles h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2em;
+            color: #d64161;
+            margin-bottom: 20px;
+            opacity: 0;
+            transform: translateY(-20px);
+            transition: all 0.8s ease;
+        }
+
+        .other-articles ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .other-articles li {
+            margin-bottom: 15px;
+            font-weight: 600;
+            color: #555;
+            cursor: pointer;
+            transition: color 0.3s, transform 0.3s;
+        }
+
+        .other-articles li:hover {
+            color: #d64161;
+            transform: translateX(5px);
+        }
+
+        /* Visible class for scroll */
+        .visible {
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 class="fade">სოციალური მედია: კავშირი თუ დამოკიდებულება?</h1>
+
+        <div class="article-content">
+            <div class="paragraph fade">
+                ადამიანსა და სოციალურ მედიას შორის მყარი კავშირი არსებობს. რამდენჯერ გაგვიღვიძია ტელეფონის შეტყობინებაზე
+                და პირველივე წუთები ეკრანს მიგვიძღვნია…
+            </div>
+
+            <div class="paragraph fade">
+                სოციალური მედია უკვე კაცობრიობის გლობალურ პრობლემად მოიაზრება, ძირითადად, პრობლემას წარმოადგენს
+                ახალგაზრდებისთვის, მომავალი თაობისთვის. პრობლემაში შეგვიძლია მოვიაზროთ თუ როგორ მოქმედებს ყურადღებაზე,
+                თვითშეფასებაზე (ლაიქები, პოპულარობა), დროსა და ემოციებზე. შეგვიძლია ვთქვათ, რომ სოციალური მედია
+                ადამიანების განუყოფელი ნაწილი, ყოველდღიურობაა.
+            </div>
+
+            <div class="paragraph fade">
+                მეტი თვალსაჩინოებისთვის, ეს ყველაფერი ფაქტის ან ზოგადი დაკვირვების მაგალითზე:
+                <ul>
+                    <li>ტელეფონის ხშირი შემოწმება</li>
+                    <li>„მოწყენილობის“ შიში ტელეფონის გარეშე</li>
+                    <li>სოციალური მედიის გავლენა თვითშეფასებაზე (ლაიქები, შედარება)</li>
+                    <li>დროის შეუმჩნევლად დაკარგვა</li>
+                </ul>
+            </div>
+
+            <div class="paragraph fade">
+                ამ ყველაფრის ფონზე ჩნდება კითხვა — არის თუ არა სოციალური მედია მხოლოდ კომუნიკაციის საშუალება, თუ ის უკვე
+                დამოკიდებულებად იქცა, რომელიც ადამიანის ყოველდღიურ ცხოვრებას მართავს?
+            </div>
+
+            <div class="paragraph fade">
+                შემიძლია გაგიზიაროთ საკუთარი გამოცდილება: სოცილურ მედიაში მრავალი ინფორმაცია ვრცელდება, ჩვენ ვიკვლევთ,
+                ვაკვირდებით, ყოველდღიურობის მომსწრენი ვართ და ამ ინფორმაციას ძირითადად სოციალური მედიიდან ვიღებთ.
+                მიღებულმა ინფორმაციამ შეიძლება ჩვენს განწყობაზე ნეგატიურად იმოქმედოს.
+            </div>
+
+            <div class="paragraph fade">
+                დროთა განმავლობაში ამ ყველაფერს ისე ვეჩვევით, რომ გააზრებასაც ვერ ვასწრებთ — სოციალური მედია ჩვენს დღის
+                წესრიგში იკავებს ადგილს. ვერც კი ამჩნევთ, როგორ ვხდებით დამოკიდებული, რამდენ დროს ვკარგავთ და როგორ
+                კარგავს ენერგიას ჩვენი ორგანიზმი. ზიანდება ჯანმრთელობაც — რაც ყველაზე ძვირფასია. და მაინც, სოციალური
+                მედია ყველას ცხოვრების ნაწილია, რადგან აქ შეგვიძლია ვიპოვოთ საკუთარი ინტერესები და საზოგადოებას საკუთარი
+                თავი გავაცნოთ.
+            </div>
+
+            <div class="paragraph fade">
+                მინდა ამ თემით ადამიანები დავაფიქრო და ავამაღლო ცნობიერება. მნიშვნელოვანია, რომ ახალგაზრდებმა ეს იცოდნენ
+                — რამდენად დიდი ზიანი შეიძლება მიაყენოს უკონტროლო გამოყენებამ.
+            </div>
+        </div>
+
+        <div class="other-articles">
+            <h2 class="fade">სხვა სტატიები</h2>
+            <ul>
+                <li>სტატია 2 </li>
+                <li>სტატია 3 </li>
+                <li>სტატია 4 </li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        const faders = document.querySelectorAll('.fade');
+
+        const appearOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const appearOnScroll = new IntersectionObserver(function (entries, observer) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+            });
+        }, appearOptions);
+
+        faders.forEach(fader => {
+            appearOnScroll.observe(fader);
+        });
+    </script>
+
+</body>
+
+</html>
